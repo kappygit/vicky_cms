@@ -1,20 +1,25 @@
-import { initializeApp } from "firebase/app";
-import { getAuth } from "firebase/auth";
-import { getFirestore } from "firebase/firestore";
 
-// Your web app's Firebase configuration
+import { initializeApp } from "firebase/app";
+import {getAuth} from "firebase/auth";
+import {getFirestore} from "firebase/firestore";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+
 const firebaseConfig = {
-  apiKey: "AIzaSyDOsDgHlBaKZ-Q7WI8fDo900oonYplbB48",
-  authDomain: "ems-crud-b015c.firebaseapp.com",
-  projectId: "ems-crud-b015c",
-  storageBucket: "ems-crud-b015c.firebasestorage.app",
-  messagingSenderId: "395814082982",
-  appId: "1:395814082982:web:bf4127ddb60ad5352fd767",
+  apiKey: "AIzaSyBjOO4gGr8iBvNr1D8ConkQxfRvTBDgxbQ",
+  authDomain: "crud-ems-eca3d.firebaseapp.com",
+  projectId: "crud-ems-eca3d",
+  storageBucket: "crud-ems-eca3d.firebasestorage.app",
+  messagingSenderId: "434053866448",
+  appId: "1:434053866448:web:ae57f7c0fed755b7ea8fd5"
 };
 
-// Initialize Firebase
-const firebaseApp = initializeApp(firebaseConfig);
-export let __AUTH = getAuth(firebaseApp);
-export let __DB = getFirestore(firebaseApp);
 
+const firebaseApp = initializeApp(firebaseConfig);
+let __AUTH=getAuth(firebaseApp);
+let __DB=getFirestore(firebaseApp);
 export default firebaseApp;
+export {__AUTH,__DB};
+
+//^JAIMIN personal firebase configuration
