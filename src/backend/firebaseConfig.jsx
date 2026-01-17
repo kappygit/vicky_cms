@@ -7,12 +7,12 @@ import {getFirestore} from "firebase/firestore";
 
 
 const firebaseConfig = {
-  apiKey: "AIzaSyBjOO4gGr8iBvNr1D8ConkQxfRvTBDgxbQ",
-  authDomain: "crud-ems-eca3d.firebaseapp.com",
-  projectId: "crud-ems-eca3d",
-  storageBucket: "crud-ems-eca3d.firebasestorage.app",
-  messagingSenderId: "434053866448",
-  appId: "1:434053866448:web:ae57f7c0fed755b7ea8fd5"
+ apiKey: "AIzaSyD-i_j0KQKs3aRaHQuYVu-uFs6xDDmutpI",
+  authDomain: "vicky-3ms.firebaseapp.com",
+  projectId: "vicky-3ms",
+  storageBucket: "vicky-3ms.firebasestorage.app",
+  messagingSenderId: "579193676738",
+  appId: "1:579193676738:web:008aa47eae2dd9f148ac5b"
 };
 
 
@@ -22,4 +22,4 @@ let __DB=getFirestore(firebaseApp);
 export default firebaseApp;
 export {__AUTH,__DB};
 
-//^JAIMIN personal firebase configuration
+//^JAIMIN personal firebase configuration 
